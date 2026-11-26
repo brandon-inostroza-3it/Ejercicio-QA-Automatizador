@@ -72,7 +72,24 @@ webqa/
 
 ## Cómo ejecutar localmente
 
-También se puede abrir `index.html` directamente desde el navegador, pero no es la mejor opción para probar el sitio, ya que algunos navegadores pueden comportarse de forma distinta con rutas relativas o recursos externos.
+1. Descargar el repositorio:
+
+   ```bash
+   git clone https://github.com/brandon-inostroza-3it/Ejercicio-QA-Automatizador.git
+   cd Ejercicio-QA-Automatizador
+   ```
+
+2. Levantar un servidor local desde la raíz del proyecto (requiere Python 3):
+
+   ```bash
+   python3 -m http.server 8000
+   ```
+
+3. Abrir en el navegador: [http://localhost:8000](http://localhost:8000)
+
+Alternativamente, se puede usar cualquier servidor estático (por ejemplo, `npx serve`) o la extensión Live Server de VS Code. Abrir `index.html` directamente desde el navegador también funciona, pero un servidor local evita problemas con rutas relativas.
+
+Para detener el servidor, presionar `Ctrl + C` en la terminal.
 
 ## Tecnologías utilizadas
 

@@ -41,7 +41,7 @@
               <li class="flex gap-2">• <span><strong>Validación de entradas:</strong> prevenir inyección SQL, XSS y command injection.</span></li>
               <li class="flex gap-2">• <span><strong>Secretos hardcodeados:</strong> detectar claves de API, passwords o tokens embebidos en el código.</span></li>
               <li class="flex gap-2">• <span><strong>Control de acceso:</strong> verificar que cada endpoint valide permisos y roles correctamente.</span></li>
-              <li class="flex gap-2">• <span><strong>Cifrado débil:</strong> evitar MD5 o SHA1 para contraseñas; usar bcrypt o SHA-256.</span></li>
+              <li class="flex gap-2">• <span><strong>Cifrado débil:</strong> evitar MD5, SHA1 o SHA-256 para contraseñas, ya que son hashes rápidos; usar bcrypt, scrypt o Argon2.</span></li>
               <li class="flex gap-2">• <span><strong>Lógica de negocio:</strong> revisar flujos que puedan saltarse pasos críticos (ej.: pagos, autorizaciones).</span></li>
             </ul>
           </div>

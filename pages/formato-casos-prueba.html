@@ -20,7 +20,7 @@
 
         <div class="mb-8 rounded-2xl border border-brand-200 bg-brand-50 p-5">
           <h2 class="text-xl font-bold text-slate-900">Plantilla de caso de prueba alineada con el plan</h2>
-          <p class="mt-2 text-slate-700">El formato del caso de prueba debe coincidir con la estructura del plan y con el modelo de negocio real del sistema: módulo, historia de usuario, nombre del caso, prioridad, precondiciones, pasos, resultado esperado y estado.</p>
+          <p class="mt-2 text-slate-700">El formato del caso de prueba debe coincidir con la estructura del plan y con el modelo de negocio real del sistema: módulo, historia de usuario, nombre del caso, prioridad, precondiciones, datos de prueba, pasos, resultado esperado, resultado obtenido, estado, evidencia, fecha y ejecutor.</p>
           <div class="mt-4 grid gap-4 md:grid-cols-2">
             <div class="rounded-xl bg-white p-4 shadow-sm border border-slate-200">
               <p class="text-xs font-semibold uppercase tracking-wide text-brand-700">Módulo</p>
@@ -43,16 +43,21 @@
                 <th class="text-left p-3">Nombre</th>
                 <th class="text-left p-3">Prioridad</th>
                 <th class="text-left p-3">Precondiciones</th>
+                <th class="text-left p-3">Datos de prueba</th>
                 <th class="text-left p-3">Pasos</th>
                 <th class="text-left p-3">Resultado esperado</th>
+                <th class="text-left p-3">Resultado obtenido</th>
                 <th class="text-left p-3">Estado</th>
+                <th class="text-left p-3">Evidencia</th>
+                <th class="text-left p-3">Fecha</th>
+                <th class="text-left p-3">Ejecutor</th>
               </tr>
             </thead>
             <tbody id="casos-ejemplo-body" class="bg-white"></tbody>
           </table>
         </div>
 
-        <div class="highlight-box mt-8">El formato de caso de prueba para este proyecto mantiene la misma estructura del plan: ID, módulo, historia de usuario, nombre, prioridad, precondiciones, pasos, resultado esperado y estado. En este caso, el valor del estado se deja en Pendiente para todos los escenarios.</div>
+        <div class="highlight-box mt-8">El formato de caso de prueba para este proyecto mantiene la misma estructura del plan: ID, módulo, historia de usuario, nombre, prioridad, precondiciones, datos de prueba, pasos, resultado esperado, resultado obtenido, estado, evidencia, fecha y ejecutor. En este caso, el estado, el resultado obtenido, la evidencia, la fecha y el ejecutor se dejan como Pendiente hasta que el caso sea ejecutado.</div>
       </div>
     </main>
 
